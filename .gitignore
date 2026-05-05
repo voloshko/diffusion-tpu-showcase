@@ -1,0 +1,10 @@
+# This is a public showcase repo — no implementation code
+impl/
+engine/
+data/
+*.py
+*.bin
+*.pt
+*.safetensors
+*.so
+*.cu
